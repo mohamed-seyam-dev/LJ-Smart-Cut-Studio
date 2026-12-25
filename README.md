@@ -27,3 +27,7 @@ Sign in with Google, select your clips on the timeline and click the lens. Revie
 Gemini receives your selected audio and instructions. To trim pauses without uploading audio, press **F2** and choose **Local only** before starting.
 
 [User guide](docs/Guide.md) · [Releases](https://github.com/mohamed-seyam-dev/LJ-Smart-Cut-Studio/releases) · [Report an issue](https://github.com/mohamed-seyam-dev/LJ-Smart-Cut-Studio/issues/new)
+
+## License
+
+Mohamed Seyam’s original code in this repository is available under the [MIT License](LICENSE). Third-party components, including those bundled with the Windows release, remain subject to their respective licenses.
