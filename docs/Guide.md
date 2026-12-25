@@ -28,4 +28,4 @@ Keep the **LJ_SmartCut** folder with the project. Premiere may reference files i
 - **Repeated takes remain** — A sequence ending in **_CUT_SILENCES** means Studio trimmed pauses only. Check the last message under Help and your Gemini sign-in.
 - **Overlapping voices** — Studio cannot isolate two people speaking at the same time on the same audio track.
 
-[Report a problem](https://github.com/mohameddseyam-cell/LJ-Smart-Cut-Studio/issues/new) with your Premiere version and the error message. Remove private paths and client information.
+[Report a problem](https://github.com/mohamed-seyam-dev/LJ-Smart-Cut-Studio/issues/new) with your Premiere version and the error message. Remove private paths and client information.
