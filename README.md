@@ -6,7 +6,7 @@
 
 Trim pauses and use Gemini to pick the best take of each line. Studio puts the edit in a new sequence and leaves your original intact.
 
-### [Download for Windows](https://github.com/mohameddseyam-cell/LJ-Smart-Cut-Studio/releases/download/v3.0.1-beta/LJ-Smart-Cut-Studio-3.0-Windows-x64.zip)
+### [Download for Windows](https://github.com/mohamed-seyam-dev/LJ-Smart-Cut-Studio/releases/download/v3.0.1-beta/LJ-Smart-Cut-Studio-3.0-Windows-x64.zip)
 
 <img src="docs/ready.png" width="32%" alt="Selected clip and duration"> <img src="docs/cut.png" width="32%" alt="Processing audio"> <img src="docs/done.png" width="32%" alt="Finished cut and duration">
 
@@ -26,4 +26,4 @@ Sign in with Google, select your clips on the timeline and click the lens. Revie
 
 Gemini receives your selected audio and instructions. To trim pauses without uploading audio, press **F2** and choose **Local only** before starting.
 
-[User guide](docs/Guide.md) · [Releases](https://github.com/mohameddseyam-cell/LJ-Smart-Cut-Studio/releases) · [Report an issue](https://github.com/mohameddseyam-cell/LJ-Smart-Cut-Studio/issues/new)
+[User guide](docs/Guide.md) · [Releases](https://github.com/mohamed-seyam-dev/LJ-Smart-Cut-Studio/releases) · [Report an issue](https://github.com/mohamed-seyam-dev/LJ-Smart-Cut-Studio/issues/new)
